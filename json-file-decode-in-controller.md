@@ -6,5 +6,5 @@ put the your json file in the storage\app\public folder
 `use Illuminate\Support\Facades\Storage;`
 
 //script in function<br>
-`$path = Storage::get('public\json\jsondata.json'); // call file json`
+`$path = Storage::get('public\json\jsondata.json'); // call file json`<br>
 `$data = json_decode($path,true); //decode file json`
