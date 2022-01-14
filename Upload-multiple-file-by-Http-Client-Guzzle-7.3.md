@@ -17,7 +17,7 @@ use Illuminate\Support\Facades\Http; //this is libary
       $response = $response->attach('file[]',file_get_contents($file),$file->getClientOriginalName());
    }`
   looked this is loop file upload array by client side and you send aggain to endpoint with array `file[]`, ok next
-3.`$response = $response->post('http://example.com/users',[
+3. `$response = $response->post('http://example.com/users',[
     'name' => 'Taylor',
   ]);`
 
