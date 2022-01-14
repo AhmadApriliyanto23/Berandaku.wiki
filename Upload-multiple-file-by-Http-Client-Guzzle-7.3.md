@@ -6,11 +6,8 @@ My first discussion is about how to send more than one file via an HTTP Client G
 `<?php
 
 namespace App\Http\Controllers\DataInput;
-
-.......
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Http; //this is libary
-.....
 `
 2. if you send to endpoint with header or token please declare it first
    `$response = Http::withHeaders([
