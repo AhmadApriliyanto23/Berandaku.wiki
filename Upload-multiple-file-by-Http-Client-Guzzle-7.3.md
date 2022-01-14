@@ -12,12 +12,12 @@ use Illuminate\Support\Facades\Http; //this is libary
          'X-Second' => 'bar'
     ]);`
   _this is example withHeaders_ .
-  `foreach($request->file('file') as $file)
+3. `foreach($request->file('file') as $file)
   {
       $response = $response->attach('file[]',file_get_contents($file),$file->getClientOriginalName());
    }`
   looked this is loop file upload array by client side and you send aggain to endpoint with array `file[]`, ok next
-3. `$response = $response->post('http://example.com/users',[
+4. `$response = $response->post('http://example.com/users',[
     'name' => 'Taylor',
   ]);`
 
