@@ -1,0 +1,2 @@
+Check this 👍 
+https://stackoverflow.com/questions/12812863/difference-between-parseint-and-parsefloat#:~:text=JavaScript%20provides%20two%20methods%20for,into%20a%20floating%2Dpoint%20number.&text=In%20this%20code%2C%20both%20lines,%22010%22%20into%20a%20number.
