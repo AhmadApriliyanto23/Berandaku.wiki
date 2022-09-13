@@ -1,4 +1,4 @@
-untuk mengambil data letak dimana titik device berada berdasarkan longtitude & latitude dalam javascript menggunakan.`<br>`
+untuk mengambil data letak dimana titik device berada berdasarkan longtitude & latitude dalam javascript menggunakan.<br>
 `navigator.geolocation.getCurrentPosition(loc => console.log(loc))`
 
 result : 
