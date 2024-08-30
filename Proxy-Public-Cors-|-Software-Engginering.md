@@ -1,0 +1,2 @@
+`https://cors-anywhere.herokuapp.com` is a public CORS proxy that allows you to bypass CORS restrictions when making requests to resources on different origins. Here's how it works:
+`fetch('https://cors-anywhere.herokuapp.com/https://example.com/data.json')`
